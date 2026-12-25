@@ -2,11 +2,11 @@ name: Build Release APK
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ MaikoTS ]
     tags:
       - 'v*'
   pull_request:
-    branches: [ main, master ]
+    branches: [ MaikoTS ]
   workflow_dispatch:
 
 permissions:
