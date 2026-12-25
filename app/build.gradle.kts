@@ -21,6 +21,16 @@ android {
         debug {
             isDebuggable = true      // ⬅️ precisa estar true pro run-as funcionar
         }
+        release {
+            // Assina com a chave de debug → APK instalável
+            signingConfig = signingConfigs.getByName("debug")
+            isMinifyEnabled = false
+            isShrinkResources = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
     }
 
     compileOptions {
