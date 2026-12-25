@@ -1,0 +1,33 @@
+# Gradle / Build
+.gradle/
+build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+
+# Android Studio / IDEs locais
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Arquivos locais de configuração
+local.properties
+
+# Assinatura / Keystore (NUNCA subir)
+*.jks
+*.keystore
+*.p12
+*.pfx
+signing.properties
+
+# Arquivos de debug/teste que geramos
+crash_*.txt
+adblock_log.txt
+media_links.txt

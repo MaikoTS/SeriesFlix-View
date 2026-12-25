@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Anel superior -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 26.6,51.6 A 27.5,27.5 0 0,1 73.45,34.55 Q 70.0,33.8 65.92,34.92 A 22.5,22.5 0 0,0 32.6,47.05 Q 29.2,49.1 26.6,51.6 Z" />
+
+    <!-- Anel inferior -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 81.08,49.23 A 27.5,27.5 0 0,1 31.47,69.77 Q 35.2,70.8 38.09,69.91 A 22.5,22.5 0 0,0 76.49,53.21 Q 79.2,51.2 81.08,49.23 Z" />
+
+    <!-- Play -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 46.0,43.0 Q 43.5,41.5 43.5,45.0 L 43.5,63.0 Q 43.5,66.5 46.5,64.8 L 65.5,55.5 Q 68.5,53.9 65.5,52.3 Z" />
+
+</vector>
