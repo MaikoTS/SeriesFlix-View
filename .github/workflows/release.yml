@@ -51,6 +51,15 @@ jobs:
           restore-keys: |
             gradle-${{ runner.os }}-
 
+      - name: Create debug signing keystore
+        run: |
+          keytool -genkeypair -noprompt \
+            -keystore app/debug.keystore \
+            -alias androiddebugkey \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass android -keypass android \
+            -dname "CN=Android Debug,O=Android,C=US"
+
       - name: Build Release APK
         run: ./gradlew assembleRelease --no-daemon --stacktrace
 

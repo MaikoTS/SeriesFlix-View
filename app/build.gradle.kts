@@ -17,7 +17,7 @@ android {
         versionName = "1.0"
     }
 
-    // ⬇️ usa a keystore fixa commitada no repo
+    // A keystore de release é gerada no CI ou localmente em app/debug.keystore.
     signingConfigs {
         create("release") {
             storeFile = file("debug.keystore")
