@@ -2,6 +2,16 @@
 
 Aplicativo Android nativo em WebView para visualização do site SeriesFlix em modo tela cheia (landscape), com bloqueio de anúncios em duas camadas e interface mínima.
 
+## 📸 Screenshots
+
+| Catálogo | Detalhes |
+| :---: | :---: |
+| ![Catálogo](docs/screenshots/1.png) | ![Detalhes](docs/screenshots/2.png) |
+
+| Player em tela cheia | Experiência sem anúncios |
+| :---: | :---: |
+| ![Player](docs/screenshots/3.png) | ![Sem anúncios](docs/screenshots/4.png) |
+
 ## Funcionalidades
 
 - WebView em tela cheia (fullscreen imersivo), travado em `sensorLandscape`
