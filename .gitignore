@@ -22,10 +22,11 @@ local.properties
 
 # Assinatura / Keystore (NUNCA subir)
 *.jks
-*.keystore
 *.p12
 *.pfx
 signing.properties
+*.keystore
+!app/debug.keystore
 
 # Arquivos de debug/teste que geramos
 crash_*.txt
