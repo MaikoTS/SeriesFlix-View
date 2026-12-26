@@ -16,14 +16,23 @@ android {
         versionCode = 1
         versionName = "1.0"
     }
+
+    // ⬇️ usa a keystore fixa commitada no repo
+    signingConfigs {
+        create("release") {
+            storeFile = file("debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
+    }
     
     buildTypes {
         debug {
             isDebuggable = true      // ⬅️ precisa estar true pro run-as funcionar
         }
         release {
-            // Assina com a chave de debug → APK instalável
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("release")
             isMinifyEnabled = false
             isShrinkResources = false
             proguardFiles(
