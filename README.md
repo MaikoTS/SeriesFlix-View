@@ -1,5 +1,10 @@
 # SeriesFlix View
 
+![Release](https://img.shields.io/github/v/release/MaikoTS/SeriesFlix-View)
+![Downloads](https://img.shields.io/github/downloads/MaikoTS/SeriesFlix-View/total)
+![License](https://img.shields.io/github/license/MaikoTS/SeriesFlix-View)
+![Kotlin](https://img.shields.io/badge/Kotlin-2.x-purple?logo=kotlin)
+
 Aplicativo Android nativo em WebView para visualização do site SeriesFlix em modo tela cheia (landscape), com bloqueio de anúncios em duas camadas e interface mínima.
 
 ## 📸 Screenshots
