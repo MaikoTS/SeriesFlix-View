@@ -11,7 +11,7 @@ Aplicativo Android nativo em WebView para visualização do site SeriesFlix em m
 | Categorias | Bloqueador de anuncios |
 | :---: | :---: |
 | ![Categorias](docs/screenshots/categorias.png) |
-| ![Sem anúncios](docs/screenshots/broqueador-anuncios.png) |
+| ![Sem anúncios](docs/screenshots/bloqueador-anuncios.png) |
 
 | Player em tela cheia | Experiência sem anúncios |
 | :---: |
