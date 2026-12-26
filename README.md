@@ -54,12 +54,6 @@ Aplicativo Android nativo em WebView para visualização do site SeriesFlix em m
 - Compilação: API 37 (ajuste conforme seu SDK/AGP)
 - Kotlin + Gradle (KTS)
 
-## Como compilar
-
-```bash
-./gradlew assembleDebug
-```
-
 ## Permissões
 
 - `INTERNET`
