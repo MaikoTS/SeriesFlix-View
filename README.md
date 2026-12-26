@@ -6,11 +6,11 @@ Aplicativo Android nativo em WebView para visualização do site SeriesFlix em m
 
 | Catálogo | Detalhes |
 | :---: | :---: |
-| ![Catálogo](docs/screenshots/1.png) | ![Detalhes](docs/screenshots/2.png) |
+| ![Catálogo](docs/screenshots/tela-inicio.png) | ![Detalhes](docs/screenshots/catalogo-de-filmes-e-series.png) | ![Detalhes2](docs/screenshots/categorias.png)
 
 | Player em tela cheia | Experiência sem anúncios |
 | :---: | :---: |
-| ![Player](docs/screenshots/3.png) | ![Sem anúncios](docs/screenshots/4.png) |
+| ![Player](docs/screenshots/player-em-tela-cheia.png) | ![Sem anúncios](docs/screenshots/4.png) |
 
 ## Funcionalidades
 
