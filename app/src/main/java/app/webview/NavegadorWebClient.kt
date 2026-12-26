@@ -304,27 +304,30 @@ class NavegadorWebClient(
         if (!request.isForMainFrame) return false
 
         val uri = request.url
-        val host = uri.host.orEmpty()
+        val scheme = uri.scheme?.lowercase().orEmpty()
+        val host = uri.host?.lowercase().orEmpty()
 
-        val dominioInterno =
-            host == "seriesflixzone.com" || host.endsWith(".seriesflixzone.com")
+        val protocoloWeb = scheme == "https" || scheme == "http"
 
-        val protocoloWeb = uri.scheme == "https" || uri.scheme == "http"
-
-        if (protocoloWeb && dominioInterno) return false
-
-        // Bloqueia navegação para hosts de ads/apostas
-        if (host.isNotEmpty() && AdBlocker.isAdRequest(request)) {
-            AdDebugLogger.log(url = "NAV-BLOCK $uri", kind = "BLOCK")
-            return true
+        // 1) Navegação interna (site principal + subdomínios) → WebView
+        if (protocoloWeb && isInternalHost(host)) {
+            return false
         }
 
-        return try {
-            view.context.startActivity(Intent(Intent.ACTION_VIEW, uri))
-            true
-        } catch (_: ActivityNotFoundException) {
-            true
+        // 2) Hosts externos explicitamente liberados → abre fora do app
+        if (protocoloWeb && isAllowedExternalHost(host)) {
+            return try {
+                view.context.startActivity(Intent(Intent.ACTION_VIEW, uri))
+                true
+            } catch (_: ActivityNotFoundException) {
+                true
+            }
         }
+
+        // 3) Qualquer outra navegação (anúncio, popunder, redirect do player,
+        //    esquema customizado, domínio desconhecido) → bloqueia silenciosamente
+        AdDebugLogger.log(url = "NAV-BLOCK $uri", kind = "BLOCK")
+        return true
     }
 
     private fun mostrarErro(webView: WebView) {
@@ -332,5 +335,26 @@ class NavegadorWebClient(
         progressBar.visibility = View.GONE
         webView.visibility = View.GONE
         errorContainer.visibility = View.VISIBLE
+    }
+
+    companion object {
+        // Domínios internos: navegam DENTRO do WebView
+        private val INTERNAL_HOSTS = listOf(
+            "seriesflixzone.com"
+        )
+
+        // Domínios externos liberados: abrem no navegador/app padrão do sistema.
+        // Adicione novos aqui conforme precisar.
+        private val ALLOWED_EXTERNAL_HOSTS = listOf(
+            "discord.gg",
+            "discord.com",
+            "discordapp.com"
+        )
+
+        private fun isInternalHost(host: String): Boolean =
+            INTERNAL_HOSTS.any { host == it || host.endsWith(".$it") }
+
+        private fun isAllowedExternalHost(host: String): Boolean =
+            ALLOWED_EXTERNAL_HOSTS.any { host == it || host.endsWith(".$it") }
     }
 }
