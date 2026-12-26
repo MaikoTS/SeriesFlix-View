@@ -47,6 +47,10 @@ Aplicativo Android nativo em WebView para visualização do site SeriesFlix em m
 
 Nenhuma permissão perigosa é solicitada em tempo de execução.
 
+## Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE) para mais detalhes.
+
 ## Aviso legal
 
 Este projeto é um cliente WebView independente, sem vínculo com o site exibido. Todo o conteúdo é carregado diretamente da fonte original. O uso é de responsabilidade do usuário e destinado a fins pessoais/educacionais.
